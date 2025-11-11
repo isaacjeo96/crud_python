@@ -1,0 +1,23 @@
+----------------------------------------------------
+
+Ignorar archivos generados por Python
+
+----------------------------------------------------
+
+pycache/
+*.pyc
+
+----------------------------------------------------
+
+Ignorar archivos de configuración o de entorno local
+
+----------------------------------------------------
+
+Nota: Aunque la contraseña está en data/data_access.py
+
+en este ejemplo, en proyectos reales se pondría en un
+
+archivo .env o config.ini que se IGNORARÍA como se indica
+
+*.env
+config.ini
